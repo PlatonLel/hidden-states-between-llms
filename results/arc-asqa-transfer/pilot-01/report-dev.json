@@ -1,0 +1,29 @@
+{
+  "split": "dev",
+  "metrics": {
+    "small": {
+      "n": 32,
+      "valid_read": 0.65625,
+      "full_lexical_coverage": 0.5,
+      "valid_citations": 0.625,
+      "success_count": 11,
+      "success": 0.34375,
+      "mean_seconds": 3.753643004762125
+    },
+    "large": {
+      "n": 32,
+      "valid_read": 0.5625,
+      "full_lexical_coverage": 0.4375,
+      "valid_citations": 0.53125,
+      "success_count": 11,
+      "success": 0.34375,
+      "mean_seconds": 3.9598980876326095
+    }
+  },
+  "large_minus_small": [
+    0,
+    -0.21875,
+    0.21875
+  ],
+  "passed": false
+}

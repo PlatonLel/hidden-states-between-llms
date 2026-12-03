@@ -1,0 +1,14 @@
+{
+  "small": {
+    "n": 32,
+    "valid_read": 32,
+    "full_lexical_coverage": 20,
+    "chose_example_ids": 3
+  },
+  "large": {
+    "n": 32,
+    "valid_read": 29,
+    "full_lexical_coverage": 19,
+    "chose_example_ids": 4
+  }
+}

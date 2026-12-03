@@ -1,0 +1,6 @@
+# Install torch==2.6.0 from the PyTorch cu124 index first.
+accelerate==1.10.0
+matplotlib==3.10.0
+peft==0.17.0
+pyarrow==18.1.0
+transformers==4.55.2

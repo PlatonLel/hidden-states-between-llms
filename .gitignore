@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+artifacts/
+runs/
+logs/
+docs/cluster.local.md
+PAPERCUTS.md

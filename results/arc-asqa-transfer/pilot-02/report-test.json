@@ -1,0 +1,113 @@
+{
+  "split": "test",
+  "metrics": {
+    "small": {
+      "n": 128,
+      "valid_read": 0.984375,
+      "full_lexical_coverage": 0.59375,
+      "valid_citations": 0.6015625,
+      "success_count": 30,
+      "success": 0.234375,
+      "mean_facet_credit": 0.4000651041666667,
+      "mean_seconds": 4.898244701718795
+    },
+    "large": {
+      "n": 128,
+      "valid_read": 0.9140625,
+      "full_lexical_coverage": 0.4765625,
+      "valid_citations": 0.5234375,
+      "success_count": 28,
+      "success": 0.21875,
+      "mean_facet_credit": 0.35546875,
+      "mean_seconds": 5.287051321200124
+    },
+    "lora": {
+      "n": 128,
+      "valid_read": 0.9765625,
+      "full_lexical_coverage": 0.59375,
+      "valid_citations": 0.578125,
+      "success_count": 27,
+      "success": 0.2109375,
+      "mean_facet_credit": 0.3707682291666667,
+      "mean_seconds": 6.02349715083983
+    },
+    "bridge": {
+      "n": 128,
+      "valid_read": 0.9921875,
+      "full_lexical_coverage": 0.5390625,
+      "valid_citations": 0.5234375,
+      "success_count": 22,
+      "success": 0.171875,
+      "mean_facet_credit": 0.3199869791666667,
+      "mean_seconds": 5.069347931948869
+    },
+    "swapped": {
+      "n": 128,
+      "valid_read": 0.984375,
+      "full_lexical_coverage": 0.5703125,
+      "valid_citations": 0.5625,
+      "success_count": 29,
+      "success": 0.2265625,
+      "mean_facet_credit": 0.3518880208333333,
+      "mean_seconds": 4.16474438781006
+    }
+  },
+  "large_minus_small": [
+    -0.015625,
+    -0.109375,
+    0.078125
+  ],
+  "bridge_deltas": {
+    "small": [
+      -0.0625,
+      -0.1328125,
+      0.0078125
+    ],
+    "lora": [
+      -0.0390625,
+      -0.109375,
+      0.03125
+    ],
+    "swapped": [
+      -0.0546875,
+      -0.125,
+      0.0078125
+    ]
+  },
+  "rubric_sensitivity": {
+    "small": {
+      "primary_delta": -0.041666666666666664,
+      "alternate_delta": -0.125,
+      "direction_reversed": false
+    },
+    "lora": {
+      "primary_delta": 0.041666666666666664,
+      "alternate_delta": -0.041666666666666664,
+      "direction_reversed": true
+    },
+    "swapped": {
+      "primary_delta": -0.125,
+      "alternate_delta": -0.08333333333333333,
+      "direction_reversed": false
+    }
+  },
+  "read_coverage_bridge_minus_swapped": [
+    -0.03125,
+    -0.0859375,
+    0.0234375
+  ],
+  "rubric_agreement": {
+    "small": 0.875,
+    "large": 0.9166666666666666,
+    "lora": 0.875,
+    "bridge": 0.875,
+    "swapped": 0.8333333333333334
+  },
+  "replay_n": 24,
+  "answer_replay_delta": [
+    -0.08333333333333333,
+    -0.20833333333333334,
+    0
+  ],
+  "passed": false
+}

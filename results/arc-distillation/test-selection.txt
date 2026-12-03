@@ -1,0 +1,16 @@
+2026-11-26T16:41:55+03:00
+Мостик 14 → 14 и LoRA выбраны по validation accuracy. Тестовые метрики ещё не рассчитаны.
+{
+  "correct": 183,
+  "n": 295,
+  "step": 210,
+  "checkpoint": "train-bridge14/checkpoint-210"
+}
+{
+  "correct": 154,
+  "n": 295,
+  "step": 70,
+  "checkpoint": "train-lora/checkpoint-70"
+}
+ee2591add6d758908c85c76bceeacea0befd2924534bfa43065ee025bdbbc5ca  train-bridge14/checkpoint-210/projection.pt
+721563442b75bee0e90ebc240ad88c147113a9d91ced4aad6401de741f44b1a5  train-lora/checkpoint-70/adapter_model.safetensors
